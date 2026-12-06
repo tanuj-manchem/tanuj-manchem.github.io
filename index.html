@@ -1,203 +1,536 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tanuj Manchem | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manchem Tanuj - Software Developer Portfolio">
+  <title>Manchem Tanuj | Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background: #0f172a;
-    color: #e2e8f0;
-}
-
-/* NAVBAR */
-nav {
-    display: flex;
-    justify-content: space-between;
-    padding: 20px 50px;
-    background: #020617;
-}
-
-nav h2 {
-    color: #38bdf8;
-}
-
-nav a {
-    color: white;
-    margin-left: 20px;
-    text-decoration: none;
-}
-
-/* HERO */
-.hero {
-    text-align: center;
-    padding: 80px 20px;
-}
-
-.hero h1 {
-    font-size: 48px;
-}
-
-.hero span {
-    color: #38bdf8;
-}
-
-.hero p {
-    margin: 15px 0;
-    font-size: 18px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background: #38bdf8;
-    color: black;
-    border-radius: 6px;
-    margin: 10px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* SECTION */
-section {
-    padding: 50px;
-}
-
-h2 {
-    color: #38bdf8;
-    margin-bottom: 20px;
-}
-
-/* CARDS */
-.card {
-    background: #1e293b;
-    padding: 20px;
-    margin: 15px 0;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-}
-
-/* SKILLS GRID */
-.skills {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-}
-
-.skill-box {
-    background: #1e293b;
-    padding: 15px;
-    border-radius: 10px;
-}
-
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 20px;
-    background: #020617;
-}
-</style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav>
-    <h2>Tanuj</h2>
-    <div>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+<header class="site-header">
+  <a class="brand" href="#home">
+    <span class="brand-mark">MT</span>
+    <span>MANCHEM TANUJ</span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#training">Training</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero section-wrap" id="home">
+
+  <div class="hero-copy">
+    <div class="eyebrow">
+      <span class="status-dot"></span>
+      OPEN TO INTERNSHIP OPPORTUNITIES
     </div>
-</nav>
 
-<!-- HERO -->
-<div class="hero">
-    <h1>Hi, I'm <span>Tanuj Manchem</span></h1>
-    <p>Full Stack Developer (MERN) | AI & Generative AI Enthusiast</p>
+    <p class="hero-kicker">HELLO, I'M</p>
 
-    <a class="btn" href="https://github.com/tanuj-manchem" target="_blank">GitHub</a>
-    <a class="btn" href="https://tanuj-manchem.github.io" target="_blank">Portfolio</a>
-</div>
+    <h1>
+      Manchem<br>
+      <span class="gradient-text">Tanuj.</span>
+    </h1>
+
+    <h2>Software Developer | Full Stack | AI Enthusiast</h2>
+
+    <p class="hero-description">
+      B.Tech Electronics and Communication Engineering student
+      graduating in 2027. Passionate about Python, full-stack
+      development, Machine Learning and Generative AI.
+      Experienced in building applications using MERN Stack,
+      Gemini AI and Retrieval-Augmented Generation.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button button-primary" href="#projects">
+        Explore Projects ↘
+      </a>
+
+      <a class="button button-outline"
+         href="resume.pdf" target="_blank">
+        Download Resume ↗
+      </a>
+    </div>
+
+    <div class="social-row">
+      <a href="https://github.com/tanuj-manchem" target="_blank">GitHub ↗</a>
+
+      <a href="https://linkedin.com/in/tanuj-manchem-36241b288"
+         target="_blank">LinkedIn ↗</a>
+
+      <a href="mailto:tanuj.manchem@sasi.ac.in">Email ↗</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="profile-card">
+      <div class="profile-top">
+        DEVELOPER PROFILE
+      </div>
+
+      <div class="avatar">MT</div>
+
+      <h3>
+        Manchem Tanuj<br>
+        <span>Software Developer</span>
+      </h3>
+
+      <p>Python | MERN Stack | Generative AI</p>
+
+      <div class="profile-stats">
+        <div>
+          <strong>8.02</strong>
+          <small>CGPA</small>
+        </div>
+
+        <div>
+          <strong>2027</strong>
+          <small>GRADUATION</small>
+        </div>
+
+        <div>
+          <strong>03</strong>
+          <small>PROJECTS</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
 
 <!-- ABOUT -->
-<section id="about">
-    <h2>About Me</h2>
-    <div class="card">
-        <p>
-        B.Tech ECE student passionate about building scalable web applications and AI-powered solutions.
-        Experienced in MERN stack and Generative AI projects using RAG and modern APIs.
-        </p>
+<section class="section-wrap section-block" id="about">
+
+  <div class="section-heading">
+    <p class="section-index">01 / ABOUT</p>
+    <h2>About <span class="gradient-text">Me</span></h2>
+  </div>
+
+  <div class="about-grid">
+
+    <div class="about-lead">
+      <p class="large-copy">
+        An Electronics and Communication Engineering student
+        passionate about building practical solutions through
+        <span>Software and AI.</span>
+      </p>
     </div>
+
+    <div class="about-detail">
+
+      <p>
+        I am pursuing B.Tech in Electronics and Communication
+        Engineering at Sasi Institute of Technology and Engineering.
+        I have a CGPA of 8.02/10 and expected graduation in 2027.
+      </p>
+
+      <p>
+        I have knowledge of Python, JavaScript, SQL, Data Structures
+        and Algorithms, and full-stack web development.
+        I enjoy developing responsive web applications and
+        AI-powered solutions.
+      </p>
+
+      <p>
+        I am seeking Software Developer Intern, Full Stack Developer
+        Intern, Python Developer Intern and AI/ML Intern opportunities.
+      </p>
+
+      <div class="quick-facts">
+        <div>
+          <small>LOCATION</small>
+          <strong>West Godavari, Andhra Pradesh</strong>
+        </div>
+
+        <div>
+          <small>EDUCATION</small>
+          <strong>B.Tech - 2027</strong>
+        </div>
+
+        <div>
+          <small>EMAIL</small>
+          <strong>tanuj.manchem@sasi.ac.in</strong>
+        </div>
+
+        <div>
+          <small>PHONE</small>
+          <strong>+91 9949985336</strong>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
 <!-- SKILLS -->
-<section>
-    <h2>Technical Skills</h2>
+<section class="section-wrap section-block" id="skills">
 
-    <div class="skills">
-        <div class="skill-box">Python, JavaScript, C, SQL</div>
-        <div class="skill-box">React.js, HTML, CSS</div>
-        <div class="skill-box">Node.js, Express.js</div>
-        <div class="skill-box">MongoDB, SQL</div>
-        <div class="skill-box">DSA, OOP, DBMS</div>
-        <div class="skill-box">Machine Learning, Gen AI</div>
-        <div class="skill-box">Git, GitHub, Postman</div>
-    </div>
+  <div class="section-heading">
+    <p class="section-index">02 / TECHNICAL SKILLS</p>
+    <h2>My Technical <span class="gradient-text">Skills</span></h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <article class="skill-card">
+      <div class="skill-icon">⌘</div>
+      <h3>Programming Languages</h3>
+      <div class="tags">
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>C</span>
+        <span>SQL</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <div class="skill-icon">▧</div>
+      <h3>Frontend Development</h3>
+      <div class="tags">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>React.js</span>
+        <span>Responsive Design</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <div class="skill-icon">⌁</div>
+      <h3>Backend & Databases</h3>
+      <div class="tags">
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>REST APIs</span>
+        <span>MongoDB</span>
+        <span>CRUD</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <div class="skill-icon">✳</div>
+      <h3>AI / Machine Learning</h3>
+      <div class="tags">
+        <span>Machine Learning</span>
+        <span>Deep Learning</span>
+        <span>Generative AI</span>
+        <span>RAG</span>
+        <span>Prompt Engineering</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <div class="skill-icon">⌘</div>
+      <h3>Core Computer Science</h3>
+      <div class="tags">
+        <span>DSA</span>
+        <span>OOP</span>
+        <span>DBMS</span>
+        <span>Computer Networks</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <div class="skill-icon">⚙</div>
+      <h3>Tools & Technologies</h3>
+      <div class="tags">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>Postman</span>
+      </div>
+    </article>
+
+  </div>
 </section>
 
 <!-- PROJECTS -->
-<section id="projects">
-    <h2>Projects</h2>
+<section class="section-wrap section-block" id="projects">
 
-    <div class="card">
-        <h3>NutriPlan AI (Featured Project)</h3>
-        <p>
-        AI-powered meal planner using Gemini API and RAG for personalized nutrition recommendations.
+  <div class="section-heading">
+    <p class="section-index">03 / PROJECTS</p>
+    <h2>My Featured <span class="gradient-text">Projects</span></h2>
+  </div>
+
+  <div class="projects-list">
+
+    <article class="project-card">
+      <div class="project-art art-nutri">
+        <div class="art-window">
+          <div class="food-symbol">✳</div>
+          <b>NutriPlan AI</b>
+          <small>SMART MEAL PLANNER</small>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">GENERATIVE AI</div>
+
+        <h3>NutriPlan AI</h3>
+
+        <p class="project-subtitle">
+          Smart Meal Planner & Pantry Assistant
         </p>
-        <p><b>Tech:</b> React, Node.js, MongoDB, AI</p>
-        <a href="https://nutriplan-ai-omega.vercel.app/" target="_blank">Live Demo</a>
-    </div>
 
-    <div class="card">
+        <p>
+          Developed an AI-powered meal-planning application
+          that generates personalized meal plans from user
+          preferences and pantry inputs. Integrated Gemini AI
+          and RAG-based retrieval to provide grounded
+          nutrition recommendations and dietary guidance.
+        </p>
+
+        <div class="tags">
+          <span>React.js</span>
+          <span>Node.js</span>
+          <span>MongoDB</span>
+          <span>Gemini AI</span>
+          <span>RAG</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://nutriplan-ai-omega.vercel.app/"
+             target="_blank">Live Project ↗</a>
+
+          <a href="https://github.com/tanuj-manchem"
+             target="_blank">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-parking">
+        <div class="parking-sign">P</div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">MERN STACK</div>
+
         <h3>Parking Management System</h3>
-        <p>MERN-based system for parking slot booking and management.</p>
-    </div>
 
-    <div class="card">
+        <p>
+          Developed a full-stack parking management application
+          for slot booking, vehicle records, real-time slot
+          availability and admin management. Implemented CRUD
+          operations, REST API integration, responsive React
+          pages and MongoDB data persistence.
+        </p>
+
+        <div class="tags">
+          <span>MongoDB</span>
+          <span>Express.js</span>
+          <span>React.js</span>
+          <span>Node.js</span>
+          <span>REST APIs</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/tanuj-manchem"
+             target="_blank">GitHub Profile ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-art art-coffee">
+        <div class="coffee-cup">☕</div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">PYTHON</div>
+
         <h3>Coffee Machine Simulator</h3>
-        <p>Python-based CLI application for automated beverage preparation.</p>
+
+        <p>
+          Developed a command-line coffee machine application
+          that prepares drinks based on user selection and
+          available ingredients. Implemented resource management,
+          payment calculation, menu handling and order validation.
+        </p>
+
+        <div class="tags">
+          <span>Python</span>
+          <span>Functions</span>
+          <span>Loops</span>
+          <span>Dictionaries</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/tanuj-manchem"
+             target="_blank">GitHub Profile ↗</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="section-wrap section-block" id="training">
+
+  <div class="section-heading">
+    <p class="section-index">04 / TRAINING</p>
+    <h2>Internship & <span class="gradient-text">Training</span></h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-date">PURPLELANE</div>
+      <div class="timeline-content">
+
+        <h3>Advanced Generative AI and Deep Learning Trainee</h3>
+
+        <p>
+          Completed practical training in Generative AI,
+          Deep Learning, prompt engineering and AI-powered
+          application development. Applied machine learning
+          and Generative AI concepts while developing
+          project-based solutions.
+        </p>
+
+        <div class="tags">
+          <span>Generative AI</span>
+          <span>Deep Learning</span>
+          <span>Prompt Engineering</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="cert-row">
+    <div>
+      <p class="mono-label">CERTIFICATIONS</p>
+      <h3>My Certifications</h3>
     </div>
 
+    <ul>
+      <li>
+        <span>NPTEL 2026</span>
+        Introduction to Internet of Things - Elite + Silver, 87%
+      </li>
+      <li>
+        <span>PurpleLane</span>
+        MERN Stack Development
+      </li>
+      <li>
+        <span>PurpleLane</span>
+        Generative AI
+      </li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="section-wrap section-block" id="education">
+
+  <div class="section-heading">
+    <p class="section-index">05 / EDUCATION</p>
+    <h2>My Academic <span class="gradient-text">Background</span></h2>
+  </div>
+
+  <div class="education-grid">
+
+    <article class="education-card">
+      <span class="edu-year">2023 - 2027</span>
+      <h3>B.Tech - Electronics and Communication Engineering</h3>
+      <p>Sasi Institute of Technology and Engineering</p>
+      <strong>CGPA: 8.02 / 10</strong>
+    </article>
+
+    <article class="education-card">
+      <span class="edu-year">2021 - 2023</span>
+      <h3>Intermediate - MPC</h3>
+      <p>Aditya Junior College</p>
+      <strong>Percentage: 86.9%</strong>
+    </article>
+
+    <article class="education-card">
+      <span class="edu-year">2021</span>
+      <h3>SSC</h3>
+      <p>Aditya Public School</p>
+      <strong>GPA: 9.8 / 10</strong>
+    </article>
+
+  </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
-    <h2>Contact</h2>
-    <div class="card">
-        <p>Email: tanuj.manchem@sasi.ac.in</p>
-        <p>
-        GitHub: <a href="https://github.com/tanuj-manchem">tanuj-manchem</a>
-        </p>
+<section class="contact-section" id="contact">
+
+  <div class="section-wrap contact-inner">
+
+    <p class="section-index">06 / CONTACT</p>
+
+    <p class="mono-label">
+      OPEN TO INTERNSHIP OPPORTUNITIES
+    </p>
+
+    <h2>
+      Let's Connect<br>
+      <span class="gradient-text">Together.</span>
+    </h2>
+
+    <p>
+      Seeking Software Developer Intern, Full Stack Developer
+      Intern, Python Developer Intern and AI/ML Intern opportunities.
+    </p>
+
+    <a class="button button-primary"
+       href="mailto:tanuj.manchem@sasi.ac.in">
+      Contact Me ↗
+    </a>
+
+    <div class="contact-details">
+      <a href="mailto:tanuj.manchem@sasi.ac.in">
+        tanuj.manchem@sasi.ac.in
+      </a>
+
+      <a href="tel:+919949985336">
+        +91 9949985336
+      </a>
+
+      <a href="https://linkedin.com/in/tanuj-manchem-36241b288"
+         target="_blank">
+        LinkedIn ↗
+      </a>
+
+      <span>West Godavari, Andhra Pradesh, India</span>
     </div>
+
+  </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-    <p>© 2026 Tanuj Manchem | Built with ❤️</p>
+</main>
+
+<footer class="site-footer">
+  <a class="brand" href="#home">MANCHEM TANUJ</a>
+  <p>© 2026 Manchem Tanuj</p>
+  <a href="#home">BACK TO TOP ↑</a>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
